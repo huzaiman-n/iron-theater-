@@ -1,13 +1,13 @@
 # 🛡️ IRON THEATER (V3)
 
-**Combined Arms Combat Simulator** — *Note: This project is 100% prompt engineering born out of late-night boredom, using Google Gemini.*
+**Combined Arms Combat Simulator**  
 
-🔗 **[Play Live Demo](https://github.io)** *(Replace `huzaiman-n` with your GitHub username)*
+🔗 **[Play Live Demo](https://github.io)** *(Replace `YOUR-USERNAME` with your GitHub username)*
 
 ---
 
 ## 🎮 Overview
-**Iron Theater** is a browser-based tactical combat simulator featuring four distinct military divisions, each with unique weapons, stats, and combat roles. Every single line of code, UI styling, and game mechanic in this V3 build was generated iteratively via AI prompting—zero manual coding from scratch.
+**Iron Theater** is a browser-based tactical combat simulator featuring four distinct military divisions, each with unique weapons, stats, and combat roles. Every single line of code, UI styling, and game mechanic in this V3 build was generated iteratively via AI prompting with Google Gemini—zero manual coding from scratch.
 
 ## ⚔️ Playable Divisions
 
@@ -27,4 +27,6 @@
 
 ---
 
-*100% prompt-engineered during a late-night boredom session.*
+### 💬 Note from the Author
+*100% prompt-engineered during a late-night boredom session—stay tuned for future updates!*  
+*If you have any suggestions, ideas, or feedback, feel free to drop a comment or message on my **[LinkedIn page](https://linkedin.com)**!*
